@@ -1,0 +1,13 @@
+# Keep the build context small and avoid copying local build artifacts / IDE
+# files into the image (the jar is built inside the Docker build itself).
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+*.iws
+*.ipr
+README.md
+.dockerignore
+Dockerfile
+docker-compose.yml
